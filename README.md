@@ -15,5 +15,6 @@ This project can read FNOL (First Notice of Loss) documents, extract important i
 - JSON output
 
 ## Run
-To run the program use the command
+To run use the command
 python main.py
+
