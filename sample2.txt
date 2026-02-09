@@ -1,0 +1,18 @@
+AUTOMOBILE LOSS NOTICE
+
+POLICY NUMBER: AUTO67890
+NAME OF INSURED: Alice Brown
+
+DATE OF LOSS: 03/01/2026
+LOCATION OF LOSS: Los Angeles
+
+DESCRIPTION OF ACCIDENT:
+Possible staged accident reported by witness. Vehicle pushed into traffic.
+
+CLAIM TYPE: injury
+
+ASSET TYPE: Motorcycle
+ESTIMATE AMOUNT: 50000
+
+CLAIMANT: Alice Brown
+CONTACT DETAILS: alice@email.com
